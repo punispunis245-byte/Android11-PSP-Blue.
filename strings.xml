@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_description">Allows PSP Blue to send user-triggered game gestures when you enable the service.</string>
+</resources>
